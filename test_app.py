@@ -23,8 +23,8 @@ class ShowcaseRoutesTest(unittest.TestCase):
         assets = sorted(set(re.findall(r"/static/[^\s\"'<>]+", html)))
         self.assertGreaterEqual(len(assets), 14)
         for asset in assets:
-            asset_res = self.client.get(asset)
-            self.assertEqual(asset_res.status_code, 200, f"Missing asset: {asset}")
+            with self.client.get(asset) as asset_res:
+                self.assertEqual(asset_res.status_code, 200, f"Missing asset: {asset}")
 
 
 if __name__ == "__main__":
