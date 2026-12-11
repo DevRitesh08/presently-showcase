@@ -4,7 +4,7 @@ from flask import Flask, jsonify, render_template
 
 app = Flask(__name__)
 
-APP_URL = os.getenv("PRESENTLY_APP_URL", "https://presently.streamlit.app/")
+APP_URL = os.getenv("PRESENTLY_APP_URL", "https://devritesh08-presently-app-wmm3i8.streamlit.app/")
 GITHUB_URL = os.getenv("PRESENTLY_GITHUB_URL", "https://github.com/DevRitesh08/Presently")
 
 

@@ -20,7 +20,7 @@ python app.py
 Open `http://127.0.0.1:5002`.
 
 Optional environment variables:
-- `PRESENTLY_APP_URL` (defaults to `https://presently.streamlit.app/`)
+- `PRESENTLY_APP_URL` (defaults to `https://devritesh08-presently-app-wmm3i8.streamlit.app/`)
 - `PRESENTLY_GITHUB_URL` (defaults to `https://github.com/DevRitesh08/Presently`)
 
 ## Vercel Deployment

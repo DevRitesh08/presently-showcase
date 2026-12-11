@@ -19,6 +19,7 @@ class ShowcaseRoutesTest(unittest.TestCase):
         html = res.get_data(as_text=True)
         self.assertIn("Presently", html)
         self.assertIn("themeToggle", html)
+        self.assertIn("https://devritesh08-presently-app-wmm3i8.streamlit.app/", html)
 
         assets = sorted(set(re.findall(r"/static/[^\s\"'<>]+", html)))
         self.assertGreaterEqual(len(assets), 14)
